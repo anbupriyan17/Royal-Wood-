@@ -95,6 +95,34 @@
             </div>
             </div>
         </section> 
+         <section class="mission-vision">
+    <div class="mv-content">
+        <h2>Our Mission</h2>
+        <p>
+            To transform your living spaces with beautifully
+            crafted furniture that combines quality, comfort
+            and timeless design. We aim to create furniture
+            that brings elegance and functionality to every
+            home.
+        </p>
+    </div>
+    <div class="mv-image">
+        <img src="./img/mission img.jpeg" alt="Luxury Living Room">
+    </div>
+    <div class="mv-image">
+        <img src="./img/vission img.jpeg" alt="Modern Furniture">
+    </div>
+    <div class="mv-content">
+        <h2>Our Vision</h2>
+        <p>
+            To become a trusted destination for quality
+            furniture by inspiring beautiful living spaces.
+            We envision a future where every home reflects
+            comfort, creativity and exceptional craftsmanship.
+        </p>
+    </div>
+
+        </section>
         <section class="QandA" id="QA">
             <h1>HAVE QUESTIONS?</h1>
             <h3 class="faqtitle">Everything You Need to Know</h3>
@@ -150,6 +178,105 @@
                     </div>
                 </div>
         </section>
+       <section class="customer-rating">
+
+    <h1>What Our Clients Say About Us</h1>
+    <p class="review-subtitle">Customer Reviews</p>
+
+    <div class="review-container">
+        <div class="review" id="review">
+
+            <div class="review-card">
+                <img src="./img/ratingimg/male 1.jpg" alt="Chris">
+                <div class="stars"><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i></div>
+                <p>I've had my sofa for over a year now, and it still looks as good as new. A timeless piece!</p>
+                <h4>Muthu k</h4>
+                <span>Madurai</span>
+            </div>
+
+            <div class="review-card">
+                <img src="./img/ratingimg/female 1.jpg" alt="Priya">
+                <div class="stars"><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i></div>
+                <p>Absolutely love my new sofa! The design is beautiful, the quality is excellent, and it perfectly matches my living room.</p>
+                <h4>Priya Sharma</h4>
+                <span>Madurai</span>
+            </div>
+
+            <div class="review-card">
+                <img src="./img/ratingimg/male2.png" alt="Chandrasekar">
+                <div class="stars"><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+                <p>The bedroom furniture is amazing. Strong materials, beautiful finishing, and excellent customer service.</p>
+                <h4>Chandrasekar</h4>
+                <span>Chennai</span>
+            </div>
+
+            <div class="review-card">
+                <img src="./img/ratingimg/male 3.webp" alt="Rajesh">
+                <div class="stars"><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+                <p>I purchased a dining table set from RoyalWood. It looks elegant and makes our family dining space special.</p>
+                <h4>Rajesh K.</h4>
+                <span>Bangalore</span>
+            </div>
+
+            <div class="review-card">
+                <img src="./img/ratingimg/female 2.jpg" alt="Sneha">
+                <div class="stars"><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+                <p>Wonderful experience! The furniture quality and attention to detail exceeded my expectations.</p>
+                <h4>Sneha R.</h4>
+                <span>Trichy</span>
+            </div>
+
+        </div>
+    </div>
+    <script>
+    const track = document.getElementById("review");
+
+    track.innerHTML += track.innerHTML;
+
+    let position = 0;
+    let speed = 0.5;
+    let isPaused = false;
+
+    track.addEventListener("mouseenter", function () {
+        isPaused = true;
+    });
+
+    track.addEventListener("mouseleave", function () {
+        isPaused = false;
+    });
+
+    function moveReviews() {
+
+        if (!isPaused) {
+
+            position -= speed;
+
+            if (Math.abs(position) >= track.scrollWidth / 2) {
+                position = 0;
+            }
+
+            track.style.transform = `translateX(${position}px)`;
+        }
+
+        requestAnimationFrame(moveReviews);
+    }
+
+    moveReviews();
+</script>
+
+</section>
     <footer class="footer">
     <div class="footer-container">
 
